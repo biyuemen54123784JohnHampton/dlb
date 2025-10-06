@@ -39,3 +39,5 @@ Finally, make sure lit works when installed via setuptools:
     python utils/lit/setup.py install
     lit --path /path/to/your/llvm/build/bin utils/lit/tests
 
+
+# Update: 2025-10-06
